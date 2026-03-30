@@ -1,0 +1,39 @@
+
+> codebanana-web-template@1.0.0 dev
+> next dev --turbopack
+
+   ▲ Next.js 15.5.14 (Turbopack)
+   - Local:        http://localhost:8000
+   - Network:      http://172.17.0.2:8000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 1528ms
+ ○ Compiling / ...
+ ✓ Compiled / in 3.3s
+ GET / 200 in 3781ms
+ GET / 200 in 192ms
+ ✓ Compiled /favicon.ico in 335ms
+ ⚠ Cross origin request detected from app-preview-2e251dc44281a9bf9dd23eaf601e7b6c.codebanana.com to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET /favicon.ico?favicon.fe8c37cd.ico 200 in 675ms
+ GET /api/data 200 in 570ms
+ GET / 200 in 186ms
+ GET /api/data 200 in 355ms
+ GET / 200 in 188ms
+ GET /api/data 200 in 355ms
+ GET / 200 in 196ms
+ GET /api/data 200 in 352ms
+ ✓ Compiled /_not-found/page in 325ms
+ GET /api/tool-errors/stats?startDate=2026-03-27&endDate=2026-03-27&env=pre 404 in 520ms
+ GET / 200 in 203ms
+ GET /favicon.ico?favicon.fe8c37cd.ico 200 in 346ms
+ GET /api/data 200 in 354ms
+ GET / 200 in 185ms
+ GET /api/data 200 in 342ms
+ GET / 200 in 373ms
+ GET /api/data 200 in 394ms
