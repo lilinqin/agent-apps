@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.local
+.env.*.local
+
+# Python packaging
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local data and tooling
+*.sqlite
+*.sqlite3
+*.db
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
