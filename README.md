@@ -8,6 +8,7 @@
 
 | 目录 | 描述 | 在线 |
 |------|------|------|
+| [jieya-games](./jieya-games/) | 解压小站 —— 三个零广告的解压小游戏合集（粒子流沙盘 / 轮廓归位 / 连锁色块，单文件无依赖） | [试玩](https://x8c1d4nm8ddco.space.mcode.cn) |
 | [nemesis-slicer](./nemesis-slicer/) | 仇人切切乐 —— 卡通角色切切乐小游戏（单文件 Canvas，零依赖） | [试玩](https://e8tt7si8gtcir.space.mcode.cn) |
 
 ## 约定
