@@ -17,6 +17,3 @@
 - App 目录内自带 README：玩法/用途、运行方式、素材来源与已知问题。
 - 能单文件跑的优先单文件；需要构建的放 `package.json` / `requirements.txt` 并在 README 里写明。
 - 涉及密钥的配置只提交 `.example` 文件。
-
-> 原先的 agent-daily 源码已移出本仓库；线上站点仍可访问：
-> https://agent-daily.codebanana.app/
